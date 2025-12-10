@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "811494494319",
+    "project_id": "snake-game-flutter-42b11",
+    "storage_bucket": "snake-game-flutter-42b11.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:811494494319:android:edcb776360762bdc353d9a",
+        "android_client_info": {
+          "package_name": "com.game.snakegameflutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyByHpRDdrfJjMLDG5yWwis8UoIs63FDocU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
